@@ -1,0 +1,58 @@
+body{
+    margin: 0;
+    height: 100%;
+    background: radial-gradient(circle,rgba(0, 0, 0, 1) 0%, rgba(29, 79, 29, 1) 24%, 
+    rgba(3, 0, 0, 1) 53%, rgba(21, 89, 27, 1) 82%, rgba(0, 0, 0, 1) 100%);
+    background-repeat: no-repeat; 
+    background-attachment: fixed;
+    /* background-repeat: no-repeat and attachment-> fixed makes it so the radial background 
+    originates from the center and doesn't repeat*/
+    /*gradient obtained from https://cssgradient.io*/
+}
+
+.form-container{
+    background-color: rgb(23, 23, 23);
+    border-radius: 15px;
+    margin: 25% auto;
+    width: 50%;
+    text-align: center;
+    padding: 20px;
+    width: 30vw;;
+}
+
+h2{
+    color: rgb(88, 147, 0);
+    font-size: x-large;
+}
+
+label{
+    display: block;
+    margin: 10px;
+    color: rgb(88, 147, 0);
+    font-size: large;
+}
+
+input{
+    width: auto;
+    padding: 5px 0 0 0;
+    margin: 5px auto;
+}
+
+textarea{
+    display: block;
+    width: auto;
+    margin: 5px auto;
+    min-height: 5em;
+    min-width: 20em;
+}
+
+button{
+    background-color: rgb(0, 0, 0);
+    font-size: x-large;
+    color: rgb(88, 147, 0);
+    margin: 10px auto;
+}
+
+button:hover{
+    background-color: rgb(93, 19, 19);
+}
